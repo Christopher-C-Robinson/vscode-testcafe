@@ -501,5 +501,10 @@
     },
     "bugs": {
         "url": "https://github.com/Christopher-C-Robinson/vscode-testcafe/issues"
+    },
+    "overrides": {
+        "@vscode/vsce": {
+            "minimatch": "11.0.10"
+        }
     }
 }
