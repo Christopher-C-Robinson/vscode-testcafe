@@ -486,7 +486,7 @@
         "bundle": "esbuild ./src/extension.ts --bundle --outfile=out/src/extension.js --external:vscode --format=cjs --platform=node --minify"
     },
     "dependencies": {
-        "testcafe-browser-tools": "^2.0.26"
+        "testcafe-browser-tools": "^2.0.27"
     },
     "devDependencies": {
         "@types/node": "^26.6.12",
